@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "CJ올리브영 업무 시스템 해킹…임직원·고객 등 790명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/449/0000368865"
+      "title": "‘집값 부담’ 경기로 눈 돌렸다…서울 거주자 경기 아파트 매수 4년 만에 최대",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061638"
     },
     {
-      "title": "\"파네토네부터 가성비까지\"…취향 따라 고르는 연말 케이크[이번주Eat템]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009315078"
+      "title": "캐시 우드가 240만불 점친 비트코인 6만불도 붕괴…12월이 더 불안한 이유는[크립토360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729847"
     },
     {
-      "title": "스테이블코인 대신 '디지털지급토큰'…정부가 '지급'에 방점 찍은 이유",
-      "url": "https://n.news.naver.com/mnews/article/421/0009313283"
+      "title": "신세계백화점, 내달 6일까지 '강원 겨울 미식 유람' 기획전",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469080"
     },
     {
-      "title": "중국 발판 삼아 세계 제패..현대차 中 라인업 확대 이유",
-      "url": "https://n.news.naver.com/mnews/article/014/0005610889"
+      "title": "반도체發 고성장…한은 긴축 딜레마[반도체 호황의 역설①]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014350420"
     },
     {
-      "title": "우리금융, 자회사 대표 4곳 신규 선임…7곳은 1년 유임 '안정 속 변화'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009314484"
+      "title": "BGF리테일, 중기부 상생 포상 2관왕…사업영역 보호·동반성장",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469228"
     },
     {
-      "title": "삼성전자 30조 ‘역대급’ 배당···이재용 회장, 한 분기에만 4488억 수령",
-      "url": "https://n.news.naver.com/mnews/article/032/0003485525"
+      "title": "정보 240만건 유출된 올리브영...'인증 밖' 시스템 뚫렸다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005447639"
     },
     {
-      "title": "올해 73만명이 종부세 낸다… 집값 급등에 19만명 늘어",
-      "url": "https://n.news.naver.com/mnews/article/081/0003703666"
+      "title": "CJ대한통운, '통관부터 배송까지' 원스톱 해상 특송 거점 구축…“아시아 이커머스 허브 도약”",
+      "url": "https://n.news.naver.com/mnews/article/030/0003490926"
     },
     {
-      "title": "2000억 수혈에도 또 셧다운…홈플러스 67개점 재휴업, M&A에 운명",
-      "url": "https://n.news.naver.com/mnews/article/421/0009313284"
+      "title": "마통 금리 7% 돌파... 매서워진 고금리 한파에 ‘영끌족’ 어쩌나",
+      "url": "https://n.news.naver.com/mnews/article/022/0004178743"
     },
     {
-      "title": "3분기까지 국민연금 적립금 1,664조 원...기금 운용수익률 13.28%",
-      "url": "https://n.news.naver.com/mnews/article/052/0002439097"
+      "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729913"
     },
     {
-      "title": "F4 회의 \"반도체경기·금융 연계 확대, 실물경제 파급 점검\"",
-      "url": "https://n.news.naver.com/mnews/article/082/0001409273"
+      "title": "밤 10시 회사로 되돌아온 400명…DL회장 호출, 새벽에야 끝나",
+      "url": "https://n.news.naver.com/mnews/article/005/0001887965"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1343.53,
-      "change": 0.56,
-      "change_pct": 0.04
+      "value": 1333.9,
+      "change": -9.63,
+      "change_pct": -0.72
     }
   },
   "gold": {
-    "price_usd": 3668.5,
-    "price_krw": 4928739,
-    "change": 132.7,
-    "change_pct": 3.75
+    "price_usd": 3639.6,
+    "price_krw": 4854862,
+    "change": 103.8,
+    "change_pct": 2.94
   },
-  "updated": "2026-11-28 12:05",
+  "updated": "2026-11-29 10:52",
   "error": null
 }
