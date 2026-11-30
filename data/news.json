@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "‘집값 부담’ 경기로 눈 돌렸다…서울 거주자 경기 아파트 매수 4년 만에 최대",
-      "url": "https://n.news.naver.com/mnews/article/029/0003061638"
+      "title": "흑자 내면 시총 미달해도 상폐 면한다…거래소 퇴출 기준 완화",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729946"
     },
     {
-      "title": "캐시 우드가 240만불 점친 비트코인 6만불도 붕괴…12월이 더 불안한 이유는[크립토360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002729847"
+      "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+      "url": "https://n.news.naver.com/mnews/article/001/0016470057"
     },
     {
-      "title": "신세계백화점, 내달 6일까지 '강원 겨울 미식 유람' 기획전",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469080"
+      "title": "코스피, 외국인 매수세에 3%대 강세…5000선 회복",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849458"
     },
     {
-      "title": "반도체發 고성장…한은 긴축 딜레마[반도체 호황의 역설①]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014350420"
+      "title": "한국거래소도 뚫렸다...상장공시시스템에서 138명 정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012483"
     },
     {
-      "title": "BGF리테일, 중기부 상생 포상 2관왕…사업영역 보호·동반성장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469228"
+      "title": "‘관리비 0원’이라더니... 대학가 등 부동산 허위 광고 227건 적발",
+      "url": "https://n.news.naver.com/mnews/article/023/0004012495"
     },
     {
-      "title": "정보 240만건 유출된 올리브영...'인증 밖' 시스템 뚫렸다",
-      "url": "https://n.news.naver.com/mnews/article/008/0005447639"
+      "title": "‘삼전닉스’ 강세에 코스피, 개장 직후 5000선 탈환…증안펀드·외국인 쌍끌이",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061815"
     },
     {
-      "title": "CJ대한통운, '통관부터 배송까지' 원스톱 해상 특송 거점 구축…“아시아 이커머스 허브 도약”",
-      "url": "https://n.news.naver.com/mnews/article/030/0003490926"
+      "title": "6년3개월 만에 최대폭 감소한 소비…'반도체·자동차' 생산 꺾였다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005448086"
     },
     {
-      "title": "마통 금리 7% 돌파... 매서워진 고금리 한파에 ‘영끌족’ 어쩌나",
-      "url": "https://n.news.naver.com/mnews/article/022/0004178743"
+      "title": "롯데, 12월 그룹 채용 시작…잡카페서 모의면접·취업 전략 지원",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849409"
     },
     {
-      "title": "삼성전자 휴머노이드 베일 벗는다…CES서 ‘일하는 로봇’ 최초 공개",
-      "url": "https://n.news.naver.com/mnews/article/016/0002729913"
+      "title": "빈폴, 100년 니트 명가 ‘할리 오브 스코틀랜드’ 협업 컬렉션",
+      "url": "https://n.news.naver.com/mnews/article/081/0003704286"
     },
     {
-      "title": "밤 10시 회사로 되돌아온 400명…DL회장 호출, 새벽에야 끝나",
-      "url": "https://n.news.naver.com/mnews/article/005/0001887965"
+      "title": "속도 내는 증안펀드… 금융권 출자 20조원 확대 여부 촉각 [뉴스 투데이]",
+      "url": "https://n.news.naver.com/mnews/article/022/0004179013"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 4915.68,
-      "change": 204.47,
-      "change_pct": 4.34
+      "value": 5073.53,
+      "change": 157.85,
+      "change_pct": 3.21
     },
     "kosdaq": {
-      "value": 708.99,
-      "change": 53.28,
-      "change_pct": 8.13
+      "value": 727.59,
+      "change": 18.6,
+      "change_pct": 2.62
     },
     "nasdaq": {
       "value": 24129.5,
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1333.9,
-      "change": -9.63,
-      "change_pct": -0.72
+      "value": 1343.53,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
-    "price_usd": 3639.6,
-    "price_krw": 4854862,
-    "change": 103.8,
-    "change_pct": 2.94
+    "price_usd": 3693.2,
+    "price_krw": 4961924,
+    "change": 53.6,
+    "change_pct": 1.47
   },
-  "updated": "2026-11-29 10:52",
+  "updated": "2026-11-30 11:26",
   "error": null
 }
