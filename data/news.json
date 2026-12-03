@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "“M&A 미공개정보로 200억 챙겼다”…주가조작 합동대응단, 상장사·PEF 임원 압수수색",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208818"
+      "title": "\"헐값 몰수\" vs \"위헌 단언 못해\"…국회서 불붙은 '거래소 대주주 지분 제한'",
+      "url": "https://n.news.naver.com/mnews/article/003/0014361211"
     },
     {
-      "title": "차기 하나은행장에 강성묵…카드 대표에 오정택(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016477373"
+      "title": "새 주인 맞은 화해, 13년 쌓은 '리뷰'서 성장 해법 찾는다[현장+]",
+      "url": "https://n.news.naver.com/mnews/article/293/0000094236"
     },
     {
-      "title": "11월 소비자 물가 2.7%로 둔화…장바구니 부담은 여전(종합2보)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005850812"
+      "title": "통합 대한항공 사장에 송보영 아시아나 대표…임원 25명 승진",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419842"
     },
     {
-      "title": "탄소 포집·제거 실적, 배출권 시장서 쓴다…정부, 인정 기준 마련",
-      "url": "https://n.news.naver.com/mnews/article/018/0006419065"
+      "title": "‘반도체 달러’에 외국인들 코스피 귀환…달러 환율 1321원, 26개월 만에 최저",
+      "url": "https://n.news.naver.com/mnews/article/032/0003486914"
     },
     {
-      "title": "신세계 이어 롯데까지 화려한 미디어파사드…백화점 ‘외벽 경쟁’ 왜?",
-      "url": "https://n.news.naver.com/mnews/article/056/0012305358"
+      "title": "김형년 두나무 부회장 사의…“네이버와 딜 완주할 수 없어”",
+      "url": "https://n.news.naver.com/mnews/article/025/0003569995"
     },
     {
-      "title": "한은 \"AI 호황에 韓 잠재성장률 2.4%\"...26년 만에 첫 반등",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274752"
+      "title": "로봇 손·장인의 눈으로…현대 ‘미래차 심장’ 뛴다",
+      "url": "https://n.news.naver.com/mnews/article/081/0003705841"
     },
     {
-      "title": "증안펀드 투자관리위원장에 강면욱 전 국민연금 CIO",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062327"
+      "title": "집값·주가 상승에 가구 자산 5% 늘어…자산 불평등 역대 최고",
+      "url": "https://n.news.naver.com/mnews/article/001/0016478556"
     },
     {
-      "title": "암참, '비즈니스 얼라이언스 어워즈' 개최…현대차·대한항공 등 수상",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418856"
+      "title": "금융위 예산 106.7% 늘어난 9.6조원…성장·민생 지원 확대",
+      "url": "https://n.news.naver.com/mnews/article/123/0002395403"
     },
     {
-      "title": "국산 전기차 배터리 리스 2년간 허용…핵심부품도 생산세액공제",
-      "url": "https://n.news.naver.com/mnews/article/003/0014357586"
+      "title": "최태원 장녀 최윤정 SK 수펙스 합류… 하이닉스엔 빅테크 전담 조직",
+      "url": "https://n.news.naver.com/mnews/article/469/0000969422"
     },
     {
-      "title": "'집값 띄우기' 허위거래 직격한 李대통령…\"과태료 '거래액의 몇 %'로\"",
-      "url": "https://n.news.naver.com/mnews/article/586/0000143470"
+      "title": "총수 사과·책임 빠진 DL이앤씨 이사회…오너 앞에선 '거수기'",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419818"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5348.86,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 732.2,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24630.58,
-      "change": -169.47,
-      "change_pct": -0.68
+      "value": 24728.62,
+      "change": 39.61,
+      "change_pct": 0.16
     },
     "usdkrw": {
-      "value": 1325.8,
-      "change": 1.82,
-      "change_pct": 0.14
+      "value": 1318.45,
+      "change": -9.03,
+      "change_pct": -0.68
     }
   },
   "gold": {
-    "price_usd": 3672.6,
-    "price_krw": 4869133,
-    "change": 44.9,
-    "change_pct": 1.24
+    "price_usd": 3773.8,
+    "price_krw": 4975566,
+    "change": 94.3,
+    "change_pct": 2.56
   },
-  "updated": "2026-12-03 01:34",
+  "updated": "2026-12-04 05:51",
   "error": null
 }
