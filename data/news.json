@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "NH농협금융, 소상공인에 2조3,725억원 보증부 대출 공급",
-      "url": "https://n.news.naver.com/mnews/article/422/0000933448"
+      "title": "드론 탐지부터 레이저 요격까지…한화, 통합 방어체계 공개",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448468"
     },
     {
-      "title": "한 달도 안 돼 100만개…CU ‘원이 도시락’ 매출 60억원",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448424"
+      "title": "호주 계열사 거쳐 영풍 의결권 봉쇄…공정위 판단 주목[영풍·MBK-고려아연 경영권분쟁 새국면]",
+      "url": "https://n.news.naver.com/mnews/article/030/0003493748"
     },
     {
-      "title": "기준금리 인상에 銀정기예금 금리 줄인상…연 4%대도",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852461"
+      "title": "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275222"
     },
     {
-      "title": "G마켓 \"중소 판매자 지원 온라인박람회 거래액 1조3천억원 돌파\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016482449"
+      "title": "제주항공, 올해 항공기 7대 도입 완료…“내년 8대 구매 도입 계획”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733356"
     },
     {
-      "title": "개미들 기대하는 증안펀드…금융당국의 깊어진 고민",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275133"
+      "title": "세계 100대 방산 매출 사상 최고 기록…한화 20위",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483665"
     },
     {
-      "title": "'자산 10억' 넘는 한국 부자, 사상 첫 50만 돌파…인구 1% 시대",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328834"
+      "title": "한 달 만에 반토막…'비트코인 4만달러 붕괴' 공포 덮쳤다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362373"
     },
     {
-      "title": "“AI가 내 돈 다 털어가면 어떡해요”…5만달러 무너진 비트코인, 공포에 떠는 개미들",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773674"
+      "title": "\"코인 수익 실현하면 2배로 포인트를\"…빗썸, '익절 더블업' 이벤트 진행",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615144"
     },
     {
-      "title": "車업계 \"로보택시 도입, 국내 산업 생태계 참여 확대해야\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451228"
+      "title": "한화금융, 아부다비금융주간 2년 연속 참가…디지털 금융 협력 확대",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690042"
     },
     {
-      "title": "\"의료 사각지대에 온정\" 쿠팡, 지역 주민 3800여명 건강검진 지원",
-      "url": "https://n.news.naver.com/mnews/article/003/0014365838"
+      "title": "에이비엘바이오 '라지스토미그', FDA 패스트트랙 지정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016483245"
     },
     {
-      "title": "현대차그룹 '이동약자 기술 영상', 광고·사회공헌상 2관왕",
-      "url": "https://n.news.naver.com/mnews/article/119/0003163026"
+      "title": "자본시장대전환위, 첫 공식 행보 “다올證 인수, 일반주주 보호 미흡”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421106"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5241.57,
+      "change": 0.02,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 712.61,
+      "change": 1.22,
+      "change_pct": 0.17
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1315.28,
+      "change": -1.11,
+      "change_pct": -0.08
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3797.3,
+    "price_krw": 4994512,
+    "change": 14.0,
+    "change_pct": 0.37
   },
-  "updated": "2026-12-06 11:03",
+  "updated": "2026-12-07 11:14",
   "error": null
 }
