@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "드론 탐지부터 레이저 요격까지…한화, 통합 방어체계 공개",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448468"
+      "title": "최태원 만난 추경호 대구시장 \"대구에 투자해달라\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486590"
     },
     {
-      "title": "호주 계열사 거쳐 영풍 의결권 봉쇄…공정위 판단 주목[영풍·MBK-고려아연 경영권분쟁 새국면]",
-      "url": "https://n.news.naver.com/mnews/article/030/0003493748"
+      "title": "비트코인 급락에 거래대금 2.3배…김치프리미엄 급등",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548106"
     },
     {
-      "title": "\"코인 100% 다 팔았다\"...'부자 아빠' 손 털더니 '경고'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001275222"
+      "title": "팬 소통 플랫폼 디어유, 뉴욕에 ‘버블하우스’…앱 속 팬심 오프라인으로",
+      "url": "https://n.news.naver.com/mnews/article/020/0003768188"
     },
     {
-      "title": "제주항공, 올해 항공기 7대 도입 완료…“내년 8대 구매 도입 계획”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002733356"
+      "title": "고려아연 최윤범 \"핵심광물은 경제안보 전략자산\"",
+      "url": "https://n.news.naver.com/mnews/article/374/0000548218"
     },
     {
-      "title": "세계 100대 방산 매출 사상 최고 기록…한화 20위",
-      "url": "https://n.news.naver.com/mnews/article/001/0016483665"
+      "title": "KDI “소비 회복세 둔화되고 20대 고용 악화”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210159"
     },
     {
-      "title": "한 달 만에 반토막…'비트코인 4만달러 붕괴' 공포 덮쳤다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005362373"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/215/0001275424"
     },
     {
-      "title": "\"코인 수익 실현하면 2배로 포인트를\"…빗썸, '익절 더블업' 이벤트 진행",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615144"
+      "title": "삼양식품, 美 크로거와 ‘불닭 히트롤’ 출시…소스 활용 영역 확대",
+      "url": "https://n.news.naver.com/mnews/article/021/0002838570"
     },
     {
-      "title": "한화금융, 아부다비금융주간 2년 연속 참가…디지털 금융 협력 확대",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690042"
+      "title": "황상연 한미약품 대표, 연말까지 자진 사임…9개월 만에 퇴진",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451918"
     },
     {
-      "title": "에이비엘바이오 '라지스토미그', FDA 패스트트랙 지정",
-      "url": "https://n.news.naver.com/mnews/article/001/0016483245"
+      "title": "반도체가 이끈 경상수지 대기록…사상 첫 연간 5000억 달러 눈앞",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970099"
     },
     {
-      "title": "자본시장대전환위, 첫 공식 행보 “다올證 인수, 일반주주 보호 미흡”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421106"
+      "title": "은행연합회, 은행권 공동 ATM 설치 4→8곳 확대",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486954"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.57,
-      "change": 0.02,
-      "change_pct": 0.0
+      "value": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0
     },
     "kosdaq": {
-      "value": 712.61,
-      "change": 1.22,
-      "change_pct": 0.17
+      "value": 729.53,
+      "change": 22.26,
+      "change_pct": 3.15
     },
     "nasdaq": {
-      "value": 24186.78,
-      "change": -586.24,
-      "change_pct": -2.37
+      "value": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49
     },
     "usdkrw": {
-      "value": 1315.28,
-      "change": -1.11,
-      "change_pct": -0.08
+      "value": 1321.84,
+      "change": 5.93,
+      "change_pct": 0.45
     }
   },
   "gold": {
-    "price_usd": 3797.3,
-    "price_krw": 4994512,
-    "change": 14.0,
-    "change_pct": 0.37
+    "price_usd": 3809.3,
+    "price_krw": 5035285,
+    "change": 24.5,
+    "change_pct": 0.65
   },
-  "updated": "2026-12-07 11:14",
+  "updated": "2026-12-08 15:58",
   "error": null
 }
