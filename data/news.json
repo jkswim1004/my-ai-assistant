@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "반도체 호황 속 3분기 명목 GDP 29.7%↑…47년 만에 최고치",
-      "url": "https://n.news.naver.com/mnews/article/055/0001409182"
+      "title": "11월 은행 가계대출 4.7조↑…집단대출에 주담대 증가폭 확대 [머니뭐니]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735274"
     },
     {
-      "title": "\"중동 입맛 잡는다\"…농심, UAE 핵심 거점서 '신라면 분식' 팝업",
-      "url": "https://n.news.naver.com/mnews/article/277/0005853845"
+      "title": "\"K스타트업, APEC 혁신기업·한인 창업가 만난다\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014375087"
     },
     {
-      "title": "삼성전자, 美 모덱서스 19.1조원에 인수…AI 데이터센터 냉각 시장 정조준",
-      "url": "https://n.news.naver.com/mnews/article/014/0005616345"
+      "title": "HUG, 첫 여성 상임이사에 김미선…자산관리본부장 선임",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083042"
     },
     {
-      "title": "관세청, '국경 마약 전면전' 선포...본청에 특별단속본부 신설",
-      "url": "https://n.news.naver.com/mnews/article/014/0005616567"
+      "title": "AMRO \"내년 4% 성장\"…AI 열풍 식으면 한국 경제 흔들",
+      "url": "https://n.news.naver.com/mnews/article/018/0006423417"
     },
     {
-      "title": "공정위, ‘소매가격 지정 혐의’ 크라운에 과징금 9800만원",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210442"
+      "title": "디지털대성, 3년 연속 역대 최대 배당 600원…분리과세 요건도 충족",
+      "url": "https://n.news.naver.com/mnews/article/008/0005453690"
     },
     {
-      "title": "'알박기'로 100억 챙기고 세금 회피… 국세청 대규모 세무조사 착수",
-      "url": "https://n.news.naver.com/mnews/article/469/0000970346"
+      "title": "삼성전자, HBM4 효과에 파운드리 매출 전분기比 5.2%↑…2위 유지",
+      "url": "https://n.news.naver.com/mnews/article/421/0009338345"
     },
     {
-      "title": "서울시, 상가 규제 완화해 주택 늘려…온수·시흥사거리역에 2247가구 공급",
-      "url": "https://n.news.naver.com/mnews/article/009/0005775402"
+      "title": "美 내년에도 금리 두 차례 인상 시사…한은 “각별한 경계감 갖고 점검”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691359"
     },
     {
-      "title": "\"30년 전 퇴직자 산재도 공시?\"…경총, 안전보건 공시 개선 건의",
-      "url": "https://n.news.naver.com/mnews/article/119/0003164294"
+      "title": "롯데온, 회원 714만명 개인정보 유출···홈페이지·문자로 공지",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488223"
     },
     {
-      "title": "하나금융, 기금형 퇴직연금 선점 나선다…그룹 TFT 출범",
-      "url": "https://n.news.naver.com/mnews/article/009/0005775275"
+      "title": "고려아연·조달청, 핵심광물 공동 비축…“경제안보 안전판 강화”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005776132"
     },
     {
-      "title": "호반그룹, 2027년 정기 임원 인사… 22명 승진",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210364"
+      "title": "양자 공포 이어 美 긴축 부담까지…겹악재 속 비트코인 5만달러 턱밑까지 [크립토360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735234"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5269.99,
-      "change": -58.42,
-      "change_pct": -1.1
+      "value": 5351.09,
+      "change": 90.21,
+      "change_pct": 1.71
     },
     "kosdaq": {
-      "value": 726.02,
-      "change": -3.51,
-      "change_pct": -0.48
+      "value": 733.78,
+      "change": 9.15,
+      "change_pct": 1.26
     },
     "nasdaq": {
-      "value": 24026.11,
-      "change": 200.07,
-      "change_pct": 0.84
+      "value": 24063.38,
+      "change": 37.27,
+      "change_pct": 0.16
     },
     "usdkrw": {
-      "value": 1318.04,
-      "change": 6.33,
-      "change_pct": 0.48
+      "value": 1321.12,
+      "change": 3.86,
+      "change_pct": 0.29
     }
   },
   "gold": {
-    "price_usd": 3798.2,
-    "price_krw": 5006179,
-    "change": 1.1,
-    "change_pct": 0.03
+    "price_usd": 3793.6,
+    "price_krw": 5011800,
+    "change": -8.2,
+    "change_pct": -0.22
   },
-  "updated": "2026-12-09 14:19",
+  "updated": "2026-12-10 18:11",
   "error": null
 }
