@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "11월 은행 가계대출 4.7조↑…집단대출에 주담대 증가폭 확대 [머니뭐니]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735274"
+      "title": "지난해 늘어난 일자리 여성·고령층 쏠림 심화…20대는 3년째 줄어",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836465"
     },
     {
-      "title": "\"K스타트업, APEC 혁신기업·한인 창업가 만난다\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014375087"
+      "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005364391"
     },
     {
-      "title": "HUG, 첫 여성 상임이사에 김미선…자산관리본부장 선임",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083042"
+      "title": "코스피 장 초반 4%대 급락에 매도 사이드카 발동",
+      "url": "https://n.news.naver.com/mnews/article/005/0001890649"
     },
     {
-      "title": "AMRO \"내년 4% 성장\"…AI 열풍 식으면 한국 경제 흔들",
-      "url": "https://n.news.naver.com/mnews/article/018/0006423417"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012310975"
     },
     {
-      "title": "디지털대성, 3년 연속 역대 최대 배당 600원…분리과세 요건도 충족",
-      "url": "https://n.news.naver.com/mnews/article/008/0005453690"
+      "title": "하나금융, 인천경제계와 지역경제 활성화 간담회…상생협력 선언",
+      "url": "https://n.news.naver.com/mnews/article/001/0016493188"
     },
     {
-      "title": "삼성전자, HBM4 효과에 파운드리 매출 전분기比 5.2%↑…2위 유지",
-      "url": "https://n.news.naver.com/mnews/article/421/0009338345"
+      "title": "AI 해킹부터 AI 안경까지…산업부·핵심기업, 신종 기술유출 공동 대응",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496112"
     },
     {
-      "title": "美 내년에도 금리 두 차례 인상 시사…한은 “각별한 경계감 갖고 점검”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691359"
+      "title": "韓증권시장서 외인 열 달째 순유출…채권도 '팔자' 전환",
+      "url": "https://n.news.naver.com/mnews/article/079/0004219354"
     },
     {
-      "title": "롯데온, 회원 714만명 개인정보 유출···홈페이지·문자로 공지",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488223"
+      "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836483"
     },
     {
-      "title": "고려아연·조달청, 핵심광물 공동 비축…“경제안보 안전판 강화”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005776132"
+      "title": "\"주차장 근무·반성문 강요\"…DL이앤씨 노조, 갑질 제보 공개",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083386"
     },
     {
-      "title": "양자 공포 이어 美 긴축 부담까지…겹악재 속 비트코인 5만달러 턱밑까지 [크립토360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735234"
+      "title": "둘째 낳으면 비수도권 특공 한번 더…정부 내놓은 결혼 페널티 해소대책",
+      "url": "https://n.news.naver.com/mnews/article/025/0003571932"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1321.12,
-      "change": 3.86,
-      "change_pct": 0.29
+      "value": 1324.57,
+      "change": 7.47,
+      "change_pct": 0.57
     }
   },
   "gold": {
-    "price_usd": 3793.6,
-    "price_krw": 5011800,
-    "change": -8.2,
-    "change_pct": -0.22
+    "price_usd": 3748.6,
+    "price_krw": 4965283,
+    "change": 2.8,
+    "change_pct": 0.07
   },
-  "updated": "2026-12-10 18:11",
+  "updated": "2026-12-11 19:46",
   "error": null
 }
