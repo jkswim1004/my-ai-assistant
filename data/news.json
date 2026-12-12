@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "지난해 늘어난 일자리 여성·고령층 쏠림 심화…20대는 3년째 줄어",
-      "url": "https://n.news.naver.com/mnews/article/028/0002836465"
+      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
+      "url": "https://n.news.naver.com/mnews/article/023/0004015000"
     },
     {
-      "title": "美 민주당서도 호평 나왔다…고려아연 제련소에 \"인상적\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364391"
+      "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
+      "url": "https://n.news.naver.com/mnews/article/092/0002449288"
     },
     {
-      "title": "코스피 장 초반 4%대 급락에 매도 사이드카 발동",
-      "url": "https://n.news.naver.com/mnews/article/005/0001890649"
+      "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
+      "url": "https://n.news.naver.com/mnews/article/008/0005454361"
+    },
+    {
+      "title": "미 국적포기 이어 중동파병까지…이재용 장남 이지호, UAE 복무 자원",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488404"
+    },
+    {
+      "title": "‘일자리 양극화’ 대기업 신규채용 10.3% 증가…영세업체는 역대 최소",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182512"
+    },
+    {
+      "title": "남양주시, 안전 확보한 수소 생산·공급·활용 체계 구축",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424131"
+    },
+    {
+      "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211199"
+    },
+    {
+      "title": "태광산업 \"시황 변화·조건 이견으로 케이조선 인수 철회\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014378910"
+    },
+    {
+      "title": "현대차그룹, 협력사에 8.5조 상생 지원",
+      "url": "https://n.news.naver.com/mnews/article/011/0004691839"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012310975"
-    },
-    {
-      "title": "하나금융, 인천경제계와 지역경제 활성화 간담회…상생협력 선언",
-      "url": "https://n.news.naver.com/mnews/article/001/0016493188"
-    },
-    {
-      "title": "AI 해킹부터 AI 안경까지…산업부·핵심기업, 신종 기술유출 공동 대응",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496112"
-    },
-    {
-      "title": "韓증권시장서 외인 열 달째 순유출…채권도 '팔자' 전환",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219354"
-    },
-    {
-      "title": "코스피, 인공지능 ‘돈가뭄’ 공포에 파랗게 질렸다…SK하이닉스 8%대 폭락",
-      "url": "https://n.news.naver.com/mnews/article/028/0002836483"
-    },
-    {
-      "title": "\"주차장 근무·반성문 강요\"…DL이앤씨 노조, 갑질 제보 공개",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083386"
-    },
-    {
-      "title": "둘째 낳으면 비수도권 특공 한번 더…정부 내놓은 결혼 페널티 해소대책",
-      "url": "https://n.news.naver.com/mnews/article/025/0003571932"
+      "url": "https://n.news.naver.com/mnews/article/214/0001541665"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.57,
-      "change": 7.47,
-      "change_pct": 0.57
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3748.6,
-    "price_krw": 4965283,
-    "change": 2.8,
-    "change_pct": 0.07
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:46",
+  "updated": "2026-12-12 19:52",
   "error": null
 }
