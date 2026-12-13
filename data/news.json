@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "풀무원 고객 57만명 개인정보 유출… 공동현관 비밀번호도 털려",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015000"
+      "title": "BNK금융, 자회사 5곳 대표 최종후보 선정",
+      "url": "https://n.news.naver.com/mnews/article/277/0005855478"
     },
     {
-      "title": "비트코인, 사상 첫 10주 연속 하락 위기…이번주말 고비",
-      "url": "https://n.news.naver.com/mnews/article/092/0002449288"
+      "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색",
+      "url": "https://n.news.naver.com/mnews/article/421/0009341844"
     },
     {
-      "title": "배터리 공장 87시간 올스톱…사이버 공격, 반도체 등 향한다면?",
-      "url": "https://n.news.naver.com/mnews/article/008/0005454361"
+      "title": "주유소 기름값 30주 연속 하락…서울 휘발윳값 1,896.2원",
+      "url": "https://n.news.naver.com/mnews/article/056/0012312008"
     },
     {
-      "title": "미 국적포기 이어 중동파병까지…이재용 장남 이지호, UAE 복무 자원",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488404"
+      "title": "경기도 순자산 84% 오르는 동안 대구 3% ‘찔끔’ 올라",
+      "url": "https://n.news.naver.com/mnews/article/032/0003488650"
     },
     {
-      "title": "‘일자리 양극화’ 대기업 신규채용 10.3% 증가…영세업체는 역대 최소",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182512"
+      "title": "OECD 회원국 중 韓, 재산 관련 세금 비중 가장 높아… 3년 연속 1위",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211255"
     },
     {
-      "title": "남양주시, 안전 확보한 수소 생산·공급·활용 체계 구축",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424131"
+      "title": "LG화학, 고객사와 전기차 분해해 차세대 소재 해법 모색",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496320"
     },
     {
-      "title": "이재용 장녀 이원주, 구글 입사…데이터 사이언티스트로 첫발",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211199"
+      "title": "농협금융 회장 최종 후보군에 고위 금융당국자 포함…이해충돌 우려",
+      "url": "https://n.news.naver.com/mnews/article/079/0004219640"
     },
     {
-      "title": "태광산업 \"시황 변화·조건 이견으로 케이조선 인수 철회\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014378910"
+      "title": "현대차·기아, 인도 진출 30년만에 연간 판매 90만대 돌파",
+      "url": "https://n.news.naver.com/mnews/article/030/0003496323"
     },
     {
-      "title": "현대차그룹, 협력사에 8.5조 상생 지원",
-      "url": "https://n.news.naver.com/mnews/article/011/0004691839"
+      "title": "1469㎞ 달린 현대차 넥쏘… 기술력과 노력의 시너지",
+      "url": "https://n.news.naver.com/mnews/article/014/0005618217"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001541665"
+      "title": "“K치킨 세계화 공로”…BBQ, 대통령 표창 수상",
+      "url": "https://n.news.naver.com/mnews/article/025/0003572123"
     }
   ],
   "stocks": {
@@ -66,9 +66,9 @@
   "gold": {
     "price_usd": 3743.7,
     "price_krw": 4955535,
-    "change": -2.1,
-    "change_pct": -0.06
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-12 19:52",
+  "updated": "2026-12-13 17:58",
   "error": null
 }
