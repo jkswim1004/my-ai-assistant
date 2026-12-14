@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "BNK금융, 자회사 5곳 대표 최종후보 선정",
-      "url": "https://n.news.naver.com/mnews/article/277/0005855478"
+      "title": "1인 가구 지갑 열었다…매출 1조원 돌파한 '이 매장'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005365228"
     },
     {
-      "title": "삼성전자, 16일 글로벌 전략회의…'에이전틱 AI'로 실적 반등 모색",
-      "url": "https://n.news.naver.com/mnews/article/421/0009341844"
+      "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396059"
     },
     {
-      "title": "주유소 기름값 30주 연속 하락…서울 휘발윳값 1,896.2원",
-      "url": "https://n.news.naver.com/mnews/article/056/0012312008"
+      "title": "작년엔 정년 연장 반대하더니…한은, 이번엔 장점만 부각",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424995"
     },
     {
-      "title": "경기도 순자산 84% 오르는 동안 대구 3% ‘찔끔’ 올라",
-      "url": "https://n.news.naver.com/mnews/article/032/0003488650"
+      "title": "뉴발란스, 내년부터 한국법인 직접 운영‥광화문에 '런 하우스'",
+      "url": "https://n.news.naver.com/mnews/article/214/0001542004"
     },
     {
-      "title": "OECD 회원국 중 韓, 재산 관련 세금 비중 가장 높아… 3년 연속 1위",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211255"
+      "title": "\"갈아타영\"…무신사 '환승' 권유하자 올리브영 고객들 새벽부터 줄섰다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005455111"
     },
     {
-      "title": "LG화학, 고객사와 전기차 분해해 차세대 소재 해법 모색",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496320"
+      "title": "LH 사장 \"향후 5~6년, 수도권에 100만 호 넘게 공급\"",
+      "url": "https://n.news.naver.com/mnews/article/079/0004220020"
     },
     {
-      "title": "농협금융 회장 최종 후보군에 고위 금융당국자 포함…이해충돌 우려",
-      "url": "https://n.news.naver.com/mnews/article/079/0004219640"
+      "title": "\"결혼해도 아이는 안 낳는다\"…신혼부부 절반 '무자녀'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001276092"
     },
     {
-      "title": "현대차·기아, 인도 진출 30년만에 연간 판매 90만대 돌파",
-      "url": "https://n.news.naver.com/mnews/article/030/0003496323"
+      "title": "LIG D&A, 방사청과 '차세대 군용 무선기' 후속 양산 계약",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083734"
     },
     {
-      "title": "1469㎞ 달린 현대차 넥쏘… 기술력과 노력의 시너지",
-      "url": "https://n.news.naver.com/mnews/article/014/0005618217"
+      "title": "금값, 101만원→58만원 '뚝'…증권가 꼽은 '저점 시기'는",
+      "url": "https://n.news.naver.com/mnews/article/018/0006424692"
     },
     {
-      "title": "“K치킨 세계화 공로”…BBQ, 대통령 표창 수상",
-      "url": "https://n.news.naver.com/mnews/article/025/0003572123"
+      "title": "한은, 13년 만에 실물 금 매입…국내 생산 물량 350kg",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836815"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1326.83,
+      "change": 0.92,
+      "change_pct": 0.07
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3712.1,
+    "price_krw": 4925325,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:58",
+  "updated": "2026-12-14 18:20",
   "error": null
 }
