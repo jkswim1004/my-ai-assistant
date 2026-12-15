@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "1인 가구 지갑 열었다…매출 1조원 돌파한 '이 매장'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005365228"
+      "title": "삼성, 전기·중공업 등 6곳에 기본급 300% '한계돌파 격려금'",
+      "url": "https://n.news.naver.com/mnews/article/422/0000936501"
     },
     {
-      "title": "원·달러 환율, 1325.0원…달러, 국제유가 급락 속 약세",
-      "url": "https://n.news.naver.com/mnews/article/123/0002396059"
+      "title": "코스피, 간신히 5000선 지켰다…하닉 자사주 매입 종료 여파",
+      "url": "https://n.news.naver.com/mnews/article/081/0003709120"
     },
     {
-      "title": "작년엔 정년 연장 반대하더니…한은, 이번엔 장점만 부각",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424995"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012313703"
     },
     {
-      "title": "뉴발란스, 내년부터 한국법인 직접 운영‥광화문에 '런 하우스'",
-      "url": "https://n.news.naver.com/mnews/article/214/0001542004"
+      "title": "삼성중공업, 美해군과 함정정비협약 체결…MRO 시장 진출 교두보",
+      "url": "https://n.news.naver.com/mnews/article/001/0016499283"
     },
     {
-      "title": "\"갈아타영\"…무신사 '환승' 권유하자 올리브영 고객들 새벽부터 줄섰다",
-      "url": "https://n.news.naver.com/mnews/article/008/0005455111"
+      "title": "[속보] 코스피, 2.4% 내린 5010 마감…가까스로 5000피 턱걸이",
+      "url": "https://n.news.naver.com/mnews/article/025/0003572678"
     },
     {
-      "title": "LH 사장 \"향후 5~6년, 수도권에 100만 호 넘게 공급\"",
-      "url": "https://n.news.naver.com/mnews/article/079/0004220020"
+      "title": "산은 \"KDB생명에 1조 수혈\" 매각 승부수",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778304"
     },
     {
-      "title": "\"결혼해도 아이는 안 낳는다\"…신혼부부 절반 '무자녀'",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276092"
+      "title": "닛케이 \"SK하이닉스, 미야기현에 반도체 후공정 공장 신설 계획\"",
+      "url": "https://n.news.naver.com/mnews/article/052/0002446846"
     },
     {
-      "title": "LIG D&A, 방사청과 '차세대 군용 무선기' 후속 양산 계약",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083734"
+      "title": "코픽스 2년11개월 만에 최고치…주담대 이자 부담 커져",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856762"
     },
     {
-      "title": "금값, 101만원→58만원 '뚝'…증권가 꼽은 '저점 시기'는",
-      "url": "https://n.news.naver.com/mnews/article/018/0006424692"
+      "title": "내년 서울 단독주택 공시가격 5.45% 상승…전국 2.83%↑",
+      "url": "https://n.news.naver.com/mnews/article/422/0000936397"
     },
     {
-      "title": "한은, 13년 만에 실물 금 매입…국내 생산 물량 350kg",
-      "url": "https://n.news.naver.com/mnews/article/028/0002836815"
+      "title": "'내 연금 얼마나 받을까'...55세부터 90세까지 예상 수령액 한눈에",
+      "url": "https://n.news.naver.com/mnews/article/660/0000123651"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 734.17,
-      "change": 26.29,
-      "change_pct": 3.71
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09
+      "value": 23291.51,
+      "change": -17.24,
+      "change_pct": -0.07
     },
     "usdkrw": {
-      "value": 1326.83,
-      "change": 0.92,
-      "change_pct": 0.07
+      "value": 1340.17,
+      "change": 16.85,
+      "change_pct": 1.27
     }
   },
   "gold": {
-    "price_usd": 3712.1,
-    "price_krw": 4925325,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3710.4,
+    "price_krw": 4972566,
+    "change": 20.8,
+    "change_pct": 0.56
   },
-  "updated": "2026-12-14 18:20",
+  "updated": "2026-12-16 00:15",
   "error": null
 }
