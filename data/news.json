@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "삼성, 전기·중공업 등 6곳에 기본급 300% '한계돌파 격려금'",
-      "url": "https://n.news.naver.com/mnews/article/422/0000936501"
+      "title": "저축은행, 소상공인 대출 문턱 낮춘다…중금리대출 확대 유도",
+      "url": "https://n.news.naver.com/mnews/article/003/0014385758"
     },
     {
-      "title": "코스피, 간신히 5000선 지켰다…하닉 자사주 매입 종료 여파",
-      "url": "https://n.news.naver.com/mnews/article/081/0003709120"
+      "title": "서울교통공사, 공공데이터 품질인증 첫 '최우수' 획득",
+      "url": "https://n.news.naver.com/mnews/article/003/0014387232"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012313703"
+      "title": "[속보] 지난달 취업자 9.4만 명 증가...청년층 14.6만 명↓·60세 이상 13.3만 명↑",
+      "url": "https://n.news.naver.com/mnews/article/052/0002447395"
     },
     {
-      "title": "삼성중공업, 美해군과 함정정비협약 체결…MRO 시장 진출 교두보",
-      "url": "https://n.news.naver.com/mnews/article/001/0016499283"
+      "title": "수도권 주택 33만7천호 부족…경기·인천 여야 의원들, 해법 모색",
+      "url": "https://n.news.naver.com/mnews/article/666/0000137011"
     },
     {
-      "title": "[속보] 코스피, 2.4% 내린 5010 마감…가까스로 5000피 턱걸이",
-      "url": "https://n.news.naver.com/mnews/article/025/0003572678"
+      "title": "포스코홀딩스, 차기 회장 인선 절차 돌입…장인화 연임 도전",
+      "url": "https://n.news.naver.com/mnews/article/018/0006426528"
     },
     {
-      "title": "산은 \"KDB생명에 1조 수혈\" 매각 승부수",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778304"
+      "title": "현대차그룹, 전기차 충전기 16배로 늘린다… 2035년까지 25만기 확충",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211971"
     },
     {
-      "title": "닛케이 \"SK하이닉스, 미야기현에 반도체 후공정 공장 신설 계획\"",
-      "url": "https://n.news.naver.com/mnews/article/052/0002446846"
+      "title": "“서울 20억 집 10년 살다 팔 때까지 낸 세금, 해외 도시 절반도 안 돼”",
+      "url": "https://n.news.naver.com/mnews/article/028/0002837153"
     },
     {
-      "title": "코픽스 2년11개월 만에 최고치…주담대 이자 부담 커져",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856762"
+      "title": "고금리·양극화·AX·GX 맞선 2027년 금융정책…금융위, 기존 제도·관행 전면 재검토",
+      "url": "https://n.news.naver.com/mnews/article/088/0001046312"
     },
     {
-      "title": "내년 서울 단독주택 공시가격 5.45% 상승…전국 2.83%↑",
-      "url": "https://n.news.naver.com/mnews/article/422/0000936397"
+      "title": "금감원, 디지털금융보안국·포용금융실 신설…포렌식팀도 눈길",
+      "url": "https://n.news.naver.com/mnews/article/001/0016503109"
     },
     {
-      "title": "'내 연금 얼마나 받을까'...55세부터 90세까지 예상 수령액 한눈에",
-      "url": "https://n.news.naver.com/mnews/article/660/0000123651"
+      "title": "앱 배달부터 북카페까지…이소영표 ‘젊은 전통시장’ 만든다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002737923"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23291.51,
-      "change": -17.24,
-      "change_pct": -0.07
-    },
     "usdkrw": {
-      "value": 1340.17,
-      "change": 16.85,
-      "change_pct": 1.27
+      "value": 1358.56,
+      "change": 35.32,
+      "change_pct": 2.67
     }
   },
   "gold": {
-    "price_usd": 3710.4,
-    "price_krw": 4972566,
-    "change": 20.8,
-    "change_pct": 0.56
+    "price_usd": 3681.1,
+    "price_krw": 5000995,
+    "change": -57.0,
+    "change_pct": -1.52
   },
-  "updated": "2026-12-16 00:15",
+  "updated": "2026-12-16 18:25",
   "error": null
 }
