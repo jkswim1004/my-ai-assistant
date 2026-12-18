@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "오토노머스에이투지, 레벨4 자율주행 핵심 기능 43개 개발…안전성 평가체계 구축 참여",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857553"
+      "title": "\"원전 늘리거나 유지\" 80% … 힘 실리는 원전 신규건설",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779498"
     },
     {
-      "title": "블랙 매력 강조한 'AMG G 63 다크 나이트 에디션' 출시…3억2730만원",
-      "url": "https://n.news.naver.com/mnews/article/421/0009349754"
+      "title": "'이 정도면 사람 아니야?'…현대차 아틀라스의 놀라운 진화 [영상]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366742"
     },
     {
-      "title": "김정관, 美 러트닉 상무장관에 \"기존 관세합의 존중해야\"…대미투자 후속 협의",
-      "url": "https://n.news.naver.com/mnews/article/014/0005620589"
+      "title": "HD현대, 필리핀 조선소서 첫 선박 건조 완료… 글로벌 생산체제 본격화",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016054"
     },
     {
-      "title": "한은 노조, ‘본점 지방 이전’ 반대 집회",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315031"
+      "title": "민주당, 신현송 ‘한은 이전’ 공개 반대에 “신중하지 못한 발언…위상에 걸맞는 책임 당부”",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489616"
     },
     {
-      "title": "쌍용건설 시공 싱가포르 우드랜드 종합병원, ‘Green Frontiers Award 2026’ 수상",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212268"
+      "title": "신세계 강남점, 국내 최초 '4조 백화점' 등극…세계 정상급 도약(종합)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014389588"
     },
     {
-      "title": "이마트, 광명·청주에 신규 점포 연이어 오픈…오프라인 경쟁력 강화",
-      "url": "https://n.news.naver.com/mnews/article/277/0005857488"
+      "title": "삼성전자, 美에 180조 베팅…최첨단 팹 3곳 더 짓는다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367022"
     },
     {
-      "title": "삼성전자, 美 텍사스 투자 최대 180조원…공장 3곳 추가-CNBC",
-      "url": "https://n.news.naver.com/mnews/article/003/0014388363"
+      "title": "비트코인 폭락에 트럼프家 기업 투자자 3.9조 손실",
+      "url": "https://n.news.naver.com/mnews/article/421/0009351874"
     },
     {
-      "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549884"
+      "title": "정부, 내년 자율주행 실증도시 5~6곳 확대, 차량 3000대 투입",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573395"
     },
     {
-      "title": "JW홀딩스, 美 AI 자율실험실 시스템 5년간 국내 유통",
-      "url": "https://n.news.naver.com/mnews/article/119/0003167298"
+      "title": "마이크론 매출 366%↑ 역대 최대…“내년 HBM 완판”",
+      "url": "https://n.news.naver.com/mnews/article/056/0012315812"
     },
     {
-      "title": "CJ온스타일, 자립준비청년 기획 상품 모바일 생방송 판매",
-      "url": "https://n.news.naver.com/mnews/article/001/0016502103"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/214/0001542960"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5111.57,
+      "value": 5153.66,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 736.28,
+      "value": 743.46,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 23448.5,
-      "change": 342.07,
-      "change_pct": 1.48
+      "value": 24420.18,
+      "change": 971.68,
+      "change_pct": 4.14
     },
     "usdkrw": {
-      "value": 1352.68,
-      "change": 11.79,
-      "change_pct": 0.88
+      "value": 1336.27,
+      "change": -16.93,
+      "change_pct": -1.25
     }
   },
   "gold": {
-    "price_usd": 3687.3,
-    "price_krw": 4987737,
-    "change": -50.8,
-    "change_pct": -1.36
+    "price_usd": 3710.4,
+    "price_krw": 4958096,
+    "change": 71.6,
+    "change_pct": 1.97
   },
-  "updated": "2026-12-17 10:42",
+  "updated": "2026-12-18 09:11",
   "error": null
 }
