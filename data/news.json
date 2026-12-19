@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"원전 늘리거나 유지\" 80% … 힘 실리는 원전 신규건설",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779498"
+      "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…규제지역도 유지",
+      "url": "https://n.news.naver.com/mnews/article/119/0003168087"
     },
     {
-      "title": "'이 정도면 사람 아니야?'…현대차 아틀라스의 놀라운 진화 [영상]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366742"
+      "title": "현대차 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 착공",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550236"
     },
     {
-      "title": "HD현대, 필리핀 조선소서 첫 선박 건조 완료… 글로벌 생산체제 본격화",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016054"
+      "title": "재경부 제1차관도 “한은 지방 이전 공식 발표도 전에 파업 얘기···과하다”",
+      "url": "https://n.news.naver.com/mnews/article/032/0003489868"
     },
     {
-      "title": "민주당, 신현송 ‘한은 이전’ 공개 반대에 “신중하지 못한 발언…위상에 걸맞는 책임 당부”",
-      "url": "https://n.news.naver.com/mnews/article/032/0003489616"
-    },
-    {
-      "title": "신세계 강남점, 국내 최초 '4조 백화점' 등극…세계 정상급 도약(종합)",
-      "url": "https://n.news.naver.com/mnews/article/003/0014389588"
-    },
-    {
-      "title": "삼성전자, 美에 180조 베팅…최첨단 팹 3곳 더 짓는다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367022"
-    },
-    {
-      "title": "비트코인 폭락에 트럼프家 기업 투자자 3.9조 손실",
-      "url": "https://n.news.naver.com/mnews/article/421/0009351874"
-    },
-    {
-      "title": "정부, 내년 자율주행 실증도시 5~6곳 확대, 차량 3000대 투입",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573395"
-    },
-    {
-      "title": "마이크론 매출 366%↑ 역대 최대…“내년 HBM 완판”",
-      "url": "https://n.news.naver.com/mnews/article/056/0012315812"
+      "title": "F&F, 테일러메이드 인수 포기…투자금 회수 택했다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427646"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001542960"
+      "url": "https://n.news.naver.com/mnews/article/056/0012316071"
+    },
+    {
+      "title": "11월 국내 주식 20조원 가까이…외국인, 3개월째 순매도",
+      "url": "https://n.news.naver.com/mnews/article/009/0005779584"
+    },
+    {
+      "title": "작년 정부부채 1400조 돌파...1년새 156조 ‘역대최대’ 증가",
+      "url": "https://n.news.naver.com/mnews/article/011/0004694220"
+    },
+    {
+      "title": "상상인플러스저축은행 해킹에 통장 비밀번호까지 유출",
+      "url": "https://n.news.naver.com/mnews/article/079/0004221860"
+    },
+    {
+      "title": "비트코인 미실현손실 538조 원...4년 전 약세장의 2배",
+      "url": "https://n.news.naver.com/mnews/article/052/0002449034"
+    },
+    {
+      "title": "지역 대표 제조 중견기업 대동 회생절차 개시 신청…대구 경제 먹구름",
+      "url": "https://n.news.naver.com/mnews/article/005/0001892154"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 743.46,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1336.27,
-      "change": -16.93,
-      "change_pct": -1.25
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3710.4,
-    "price_krw": 4958096,
-    "change": 71.6,
-    "change_pct": 1.97
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:11",
+  "updated": "2026-12-19 09:06",
   "error": null
 }
