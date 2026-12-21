@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "\"왜 저런 땅을\" 손가락질 받았는데…35년 만에 '5억→130억원' 반전",
-      "url": "https://n.news.naver.com/mnews/article/215/0001276817"
+      "title": "양양공항 국제선 3년여 만에 재개…\"강원에 유커 몰려온다\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367805"
     },
     {
-      "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509138"
+      "title": "삼성디스플레이 QD-OLED, UL 색 표현 검증 통과",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212902"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937859"
+      "title": "정부, 전기료 우회 인상카드 만지작",
+      "url": "https://n.news.naver.com/mnews/article/009/0005780361"
     },
     {
-      "title": "4년 전의 데자뷔, 내년 비트코인 전망은? [김민승의 ₿피셜]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367608"
+      "title": "뒷좌석은 ‘회장님 집무실’… 쇼퍼드리븐의 정수 보여준 GV90 네오룬[시승기]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212892"
     },
     {
-      "title": "\"법차손이라도 풀어달라…골든타임 놓칠까 두렵다\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457601"
+      "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
+      "url": "https://n.news.naver.com/mnews/article/003/0014395456"
     },
     {
-      "title": "텍사스서 이웃 되는 삼성·TSMC…왜 2나노일까",
-      "url": "https://n.news.naver.com/mnews/article/119/0003168236"
+      "title": "\"반도체 공급과잉 아직 이르다\" 빅테크, 2028년 메모리까지 선점 경쟁[주末머니]",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858765"
     },
     {
-      "title": "350여곳 지방이전 판도라 상자 열린다…집단행동 확산 조짐",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393588"
-    },
-    {
-      "title": "BNK경남은행장 김태한 연임, BNK시스템 대표 배진호 내정",
-      "url": "https://n.news.naver.com/mnews/article/079/0004221958"
+      "title": "내린다던 D램 가격, 내년 41% 뛴다…“매출 첫 1조달러 돌파”",
+      "url": "https://n.news.naver.com/mnews/article/025/0003573808"
     },
     {
       "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
       "url": "https://n.news.naver.com/mnews/article/015/0005367659"
     },
     {
-      "title": "\"명화 입은 미피부터 반값 한우까지\"…크리스마스 준비해볼까[위클리 쇼핑]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393586"
+      "title": "서울 장위·신림에 7천 세대 규모 주거단지 조성…을지로엔 49층 복합공간",
+      "url": "https://n.news.naver.com/mnews/article/056/0012316788"
+    },
+    {
+      "title": "예보, 캄코시티 14년 만에 회수 종결…피해자 구제 열린다",
+      "url": "https://n.news.naver.com/mnews/article/008/0005457961"
     }
   ],
   "stocks": {
     "kospi": {
       "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1342.33,
+      "change": 3.53,
+      "change_pct": 0.26
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3685.6,
+    "price_krw": 4947291,
+    "change": 7.7,
+    "change_pct": 0.21
   },
-  "updated": "2026-12-20 08:43",
+  "updated": "2026-12-21 09:11",
   "error": null
 }
