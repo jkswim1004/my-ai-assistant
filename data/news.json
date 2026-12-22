@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "양양공항 국제선 3년여 만에 재개…\"강원에 유커 몰려온다\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367805"
+      "title": "한은 노조 “이익금 의무 출연은 독립성 위협하는 것”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212962"
     },
     {
-      "title": "삼성디스플레이 QD-OLED, UL 색 표현 검증 통과",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212902"
+      "title": "신반포12차·송파미성 등 재건축 속도…서울 7곳서 ‘5914가구’ 공급 탄력 [부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740170"
     },
     {
-      "title": "정부, 전기료 우회 인상카드 만지작",
-      "url": "https://n.news.naver.com/mnews/article/009/0005780361"
+      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
     },
     {
-      "title": "뒷좌석은 ‘회장님 집무실’… 쇼퍼드리븐의 정수 보여준 GV90 네오룬[시승기]",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212892"
+      "title": "안심순찰도 일자리로… 정부, 2027년 공공일자리 150만명 제공",
+      "url": "https://n.news.naver.com/mnews/article/022/0004184923"
     },
     {
-      "title": "정부, 통폐합 공공기관 직원에 2년간 480만원 특별수당",
-      "url": "https://n.news.naver.com/mnews/article/003/0014395456"
+      "title": "LG, 연말 이웃사랑성금 120억원 기탁…27년간 누적 2600억원",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859507"
     },
     {
-      "title": "\"반도체 공급과잉 아직 이르다\" 빅테크, 2028년 메모리까지 선점 경쟁[주末머니]",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858765"
+      "title": "김정관 “최고가격제 적절한 종료 시점 다가오는 중…반도체 투자 위축 체감 없어”",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695335"
     },
     {
-      "title": "내린다던 D램 가격, 내년 41% 뛴다…“매출 첫 1조달러 돌파”",
-      "url": "https://n.news.naver.com/mnews/article/025/0003573808"
+      "title": "CU, 내년 키워드 'BOUNCE'…외국인 잡고 먹거리·글로벌 키운다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859391"
     },
     {
-      "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367659"
+      "title": "자영업자 13.5만명 '코로나 빚' 감면…성실하게 빚 갚으면 이자 절반 환급",
+      "url": "https://n.news.naver.com/mnews/article/469/0000972909"
     },
     {
-      "title": "서울 장위·신림에 7천 세대 규모 주거단지 조성…을지로엔 49층 복합공간",
-      "url": "https://n.news.naver.com/mnews/article/056/0012316788"
+      "title": "GS건설, 포스코이앤씨와 5719억원 규모 필리핀 도로 건설공사 공동 수주",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781088"
     },
     {
-      "title": "예보, 캄코시티 14년 만에 회수 종결…피해자 구제 열린다",
-      "url": "https://n.news.naver.com/mnews/article/008/0005457961"
+      "title": "유가 내리고 증시 식자 생산자물가 꺾였다…\"물가 부담은 여전\"",
+      "url": "https://n.news.naver.com/mnews/article/469/0000972895"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5204.95,
+      "change": -85.39,
+      "change_pct": -1.61
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 749.63,
+      "change": -9.56,
+      "change_pct": -1.26
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1342.33,
-      "change": 3.53,
-      "change_pct": 0.26
+      "value": 1337.68,
+      "change": -4.72,
+      "change_pct": -0.35
     }
   },
   "gold": {
-    "price_usd": 3685.6,
-    "price_krw": 4947291,
-    "change": 7.7,
-    "change_pct": 0.21
+    "price_usd": 3633.0,
+    "price_krw": 4859791,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 09:11",
+  "updated": "2026-12-22 11:32",
   "error": null
 }
