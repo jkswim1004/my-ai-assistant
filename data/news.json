@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한은 노조 “이익금 의무 출연은 독립성 위협하는 것”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212962"
+      "title": "공공기관 청년채용 확대하고 ‘역량개발 크레딧’ 5년마다 지급…239만명 일자리 대책 [2027년 경제정책방향]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781093"
     },
     {
-      "title": "신반포12차·송파미성 등 재건축 속도…서울 7곳서 ‘5914가구’ 공급 탄력 [부동산360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740170"
+      "title": "이마트, 연말 홈파티 수요 잡는다…창립 33주년 2차 할인 행사",
+      "url": "https://n.news.naver.com/mnews/article/003/0014400978"
     },
     {
-      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
+      "title": "[단독]지투지바이오, 메타바이오 5500원 맞불에도 “공개매수가 인상 없다”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006429198"
     },
     {
-      "title": "안심순찰도 일자리로… 정부, 2027년 공공일자리 150만명 제공",
-      "url": "https://n.news.naver.com/mnews/article/022/0004184923"
+      "title": "美반도체 급락에도 삼전닉스 '강세'....장초반 2%대↑",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277210"
     },
     {
-      "title": "LG, 연말 이웃사랑성금 120억원 기탁…27년간 누적 2600억원",
-      "url": "https://n.news.naver.com/mnews/article/277/0005859507"
+      "title": "“집은 작아도 TV는 큰 게 좋아”…LG디플, 더 밝아진 97인치 OLED 공개",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781167"
     },
     {
-      "title": "김정관 “최고가격제 적절한 종료 시점 다가오는 중…반도체 투자 위축 체감 없어”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004695335"
+      "title": "낡은 창원 마천일반산업단지, 친환경·첨단 공간으로 탈바꿈",
+      "url": "https://n.news.naver.com/mnews/article/658/0000164699"
     },
     {
-      "title": "CU, 내년 키워드 'BOUNCE'…외국인 잡고 먹거리·글로벌 키운다",
-      "url": "https://n.news.naver.com/mnews/article/277/0005859391"
+      "title": "삼성전자 “내년 TV·가전·스마트폰에 에이전틱 AI 전면 적용”",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016845"
     },
     {
-      "title": "자영업자 13.5만명 '코로나 빚' 감면…성실하게 빚 갚으면 이자 절반 환급",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972909"
+      "title": "2인 가구 한달 840만원 벌어도 이젠 공공 임대주택 입주 가능",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016974"
     },
     {
-      "title": "GS건설, 포스코이앤씨와 5719억원 규모 필리핀 도로 건설공사 공동 수주",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781088"
+      "title": "부천·안양·평택·파주 철도 지하화…7조 7000억원 규모",
+      "url": "https://n.news.naver.com/mnews/article/081/0003711343"
     },
     {
-      "title": "유가 내리고 증시 식자 생산자물가 꺾였다…\"물가 부담은 여전\"",
-      "url": "https://n.news.naver.com/mnews/article/469/0000972895"
+      "title": "SK이노, 8년만에 SKIET 품는다…사업재편 막바지",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740292"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5204.95,
-      "change": -85.39,
-      "change_pct": -1.61
+      "value": 5296.87,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 749.63,
-      "change": -9.56,
-      "change_pct": -1.26
+      "value": 745.91,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25017.28,
-      "change": 129.1,
-      "change_pct": 0.52
+      "value": 24745.98,
+      "change": -271.3,
+      "change_pct": -1.08
     },
     "usdkrw": {
-      "value": 1337.68,
-      "change": -4.72,
-      "change_pct": -0.35
+      "value": 1334.98,
+      "change": 3.47,
+      "change_pct": 0.26
     }
   },
   "gold": {
-    "price_usd": 3633.0,
-    "price_krw": 4859791,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3620.1,
+    "price_krw": 4832761,
+    "change": -15.8,
+    "change_pct": -0.43
   },
-  "updated": "2026-12-22 11:32",
+  "updated": "2026-12-23 10:01",
   "error": null
 }
