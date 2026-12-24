@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "공공기관 청년채용 확대하고 ‘역량개발 크레딧’ 5년마다 지급…239만명 일자리 대책 [2027년 경제정책방향]",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781093"
+      "title": "한은 세종 이전 반발에 노조 간부 삭발…1000여명 청와대까지 행진",
+      "url": "https://n.news.naver.com/mnews/article/654/0000218879"
     },
     {
-      "title": "이마트, 연말 홈파티 수요 잡는다…창립 33주년 2차 할인 행사",
-      "url": "https://n.news.naver.com/mnews/article/003/0014400978"
+      "title": "[속보] 피치, 한국신용등급 ‘AA-’ 유지",
+      "url": "https://n.news.naver.com/mnews/article/025/0003574790"
     },
     {
-      "title": "[단독]지투지바이오, 메타바이오 5500원 맞불에도 “공개매수가 인상 없다”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006429198"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213476"
     },
     {
-      "title": "美반도체 급락에도 삼전닉스 '강세'....장초반 2%대↑",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277210"
+      "title": "철도 작업정보 실시간 공유·탈선 자동제동 도입…반복 사고 막는다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624058"
     },
     {
-      "title": "“집은 작아도 TV는 큰 게 좋아”…LG디플, 더 밝아진 97인치 OLED 공개",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781167"
+      "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
+      "url": "https://n.news.naver.com/mnews/article/020/0003772105"
     },
     {
-      "title": "낡은 창원 마천일반산업단지, 친환경·첨단 공간으로 탈바꿈",
-      "url": "https://n.news.naver.com/mnews/article/658/0000164699"
+      "title": "LH, AI 활용해 임대주택 유지보수 신청 편의 높인다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741247"
     },
     {
-      "title": "삼성전자 “내년 TV·가전·스마트폰에 에이전틱 AI 전면 적용”",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016845"
+      "title": "트리니티항공, 인천~시드니 취항 4주년…누적 탑승객 45만명 돌파",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741266"
     },
     {
-      "title": "2인 가구 한달 840만원 벌어도 이젠 공공 임대주택 입주 가능",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016974"
+      "title": "AI 호재 반짝…美 긴축 우려에 비트코인 주춤[코인뉴스]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003170216"
     },
     {
-      "title": "부천·안양·평택·파주 철도 지하화…7조 7000억원 규모",
-      "url": "https://n.news.naver.com/mnews/article/081/0003711343"
+      "title": "반도체·주택 공사 늘자…3분기 건설 계약액 77조원, 28.4% 증가",
+      "url": "https://n.news.naver.com/mnews/article/421/0009362837"
     },
     {
-      "title": "SK이노, 8년만에 SKIET 품는다…사업재편 막바지",
-      "url": "https://n.news.naver.com/mnews/article/016/0002740292"
+      "title": "G마켓, 성탄·신정에도 '스타배송' 정상 운영…익일 도착 보장",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518248"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5296.87,
+      "value": 5253.55,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 745.91,
+      "value": 742.43,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1334.98,
-      "change": 3.47,
-      "change_pct": 0.26
+      "value": 1336.58,
+      "change": 0.25,
+      "change_pct": 0.02
     }
   },
   "gold": {
-    "price_usd": 3620.1,
-    "price_krw": 4832761,
-    "change": -15.8,
-    "change_pct": -0.43
+    "price_usd": 3626.9,
+    "price_krw": 4847641,
+    "change": 19.6,
+    "change_pct": 0.54
   },
-  "updated": "2026-12-23 10:01",
+  "updated": "2026-12-24 10:10",
   "error": null
 }
