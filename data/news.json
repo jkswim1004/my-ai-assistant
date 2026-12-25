@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한은 세종 이전 반발에 노조 간부 삭발…1000여명 청와대까지 행진",
-      "url": "https://n.news.naver.com/mnews/article/654/0000218879"
+      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016519920"
     },
     {
-      "title": "[속보] 피치, 한국신용등급 ‘AA-’ 유지",
-      "url": "https://n.news.naver.com/mnews/article/025/0003574790"
+      "title": "자산 불평등 요인 94%는 부동산…청년층 내 집 보유 격차도 커져",
+      "url": "https://n.news.naver.com/mnews/article/056/0012319735"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213476"
+      "title": "국민연금, 주가 23% 빠진 뒤 국내주식 보유 기준 강화[마켓인]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430807"
     },
     {
-      "title": "철도 작업정보 실시간 공유·탈선 자동제동 도입…반복 사고 막는다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624058"
+      "title": "금융위 금정국장, 행시 44회 이동훈…3기수 건너뛴 ‘파격 인사’",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066207"
     },
     {
-      "title": "한은 “올해 금리인상으로 2년뒤 서울 집값 11.3% 하락 효과”",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772105"
+      "title": "SK하이닉스, 현금 '13.4조원' 쏜다...AI·반도체 펀드 출자",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277346"
     },
     {
-      "title": "LH, AI 활용해 임대주택 유지보수 신청 편의 높인다",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741247"
+      "title": "예보 노조, 지방 이전 반발… “정치적 이해관계 배제돼야”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213945"
     },
     {
-      "title": "트리니티항공, 인천~시드니 취항 4주년…누적 탑승객 45만명 돌파",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741266"
+      "title": "올해 3만호 착공…‘크리스마스 약속’ 지킨 오세훈",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782248"
     },
     {
-      "title": "AI 호재 반짝…美 긴축 우려에 비트코인 주춤[코인뉴스]",
-      "url": "https://n.news.naver.com/mnews/article/119/0003170216"
+      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213960"
     },
     {
-      "title": "반도체·주택 공사 늘자…3분기 건설 계약액 77조원, 28.4% 증가",
-      "url": "https://n.news.naver.com/mnews/article/421/0009362837"
+      "title": "‘심야 갑질’ 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정",
+      "url": "https://n.news.naver.com/mnews/article/028/0002838478"
     },
     {
-      "title": "G마켓, 성탄·신정에도 '스타배송' 정상 운영…익일 도착 보장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518248"
+      "title": "서울 집값 4주째 뚝뚝… 영등포·양천도 꺾였다",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624478"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5253.55,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 742.43,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.58,
-      "change": 0.25,
-      "change_pct": 0.02
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3626.9,
-    "price_krw": 4847641,
-    "change": 19.6,
-    "change_pct": 0.54
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:10",
+  "updated": "2026-12-25 10:04",
   "error": null
 }
