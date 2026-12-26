@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "농협·수협 등 지방 이전 공동 대응…예보도 반발(종합2보)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016519920"
+      "title": "\"첫 출근 전에 관둬야겠다\" 줄퇴사…발칵 뒤집힌 '신의 직장'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369762"
     },
     {
-      "title": "자산 불평등 요인 94%는 부동산…청년층 내 집 보유 격차도 커져",
-      "url": "https://n.news.naver.com/mnews/article/056/0012319735"
+      "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/437/0000527390"
     },
     {
-      "title": "국민연금, 주가 23% 빠진 뒤 국내주식 보유 기준 강화[마켓인]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430807"
+      "title": "홍대역 반경 600m에만 11곳…올리브영의 이유 있는 '밀집 출점'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009364889"
     },
     {
-      "title": "금융위 금정국장, 행시 44회 이동훈…3기수 건너뛴 ‘파격 인사’",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066207"
+      "title": "부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보",
+      "url": "https://n.news.naver.com/mnews/article/031/0001087101"
     },
     {
-      "title": "SK하이닉스, 현금 '13.4조원' 쏜다...AI·반도체 펀드 출자",
-      "url": "https://n.news.naver.com/mnews/article/215/0001277346"
+      "title": "비트코인 4만5000달러대· ETF 80억달러 이탈…‘크립토 윈터’ 끝이 안 보인다[2026년 코인테크 어땠나]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741700"
     },
     {
-      "title": "예보 노조, 지방 이전 반발… “정치적 이해관계 배제돼야”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213945"
+      "title": "美 S&P500 기업, 올해만 자사주 1.2조 달러 매입 전망…“사상 최대 유력”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741651"
     },
     {
-      "title": "올해 3만호 착공…‘크리스마스 약속’ 지킨 오세훈",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782248"
+      "title": "잇단 해킹에 달라진 기업들...사이버보험료 급증",
+      "url": "https://n.news.naver.com/mnews/article/660/0000124428"
     },
     {
-      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213960"
+      "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107598"
     },
     {
-      "title": "‘심야 갑질’ 이해욱 DL 회장, 이사회서 사과…노조, 경찰 고소 예정",
-      "url": "https://n.news.naver.com/mnews/article/028/0002838478"
+      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520073"
     },
     {
-      "title": "서울 집값 4주째 뚝뚝… 영등포·양천도 꺾였다",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624478"
+      "title": "다시 기세 오른 '킹달러'…올해 7.9% 상승, 4년 만에 최대폭 전망",
+      "url": "https://n.news.naver.com/mnews/article/421/0009365268"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.99,
-      "change": -3.26,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861014,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 10:04",
+  "updated": "2026-12-26 09:54",
   "error": null
 }
