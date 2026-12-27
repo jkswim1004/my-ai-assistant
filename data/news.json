@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "\"첫 출근 전에 관둬야겠다\" 줄퇴사…발칵 뒤집힌 '신의 직장'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369762"
+      "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520667"
     },
     {
-      "title": "관세청도 털렸다…86만명 이름·여권번호 일부 등 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/437/0000527390"
+      "title": "한물간 줄 알았는데…일주일 만에 82% 폭등한 기업의 반전",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369981"
     },
     {
-      "title": "홍대역 반경 600m에만 11곳…올리브영의 이유 있는 '밀집 출점'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009364889"
+      "title": "서울 휘발윳값 1850원대로…주유소 기름값 32주째 하락",
+      "url": "https://n.news.naver.com/mnews/article/448/0000659780"
     },
     {
-      "title": "부산시, 공공기관 14곳 이전 준비 본격화…청사 34곳 확보",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087101"
+      "title": "함박스테이크 반값·크림리조또 4000원…유통가 ‘연말 특수 잡기’ 할인전",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696695"
     },
     {
-      "title": "비트코인 4만5000달러대· ETF 80억달러 이탈…‘크립토 윈터’ 끝이 안 보인다[2026년 코인테크 어땠나]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741700"
+      "title": "美 증시엔 산타 왔는데…코스피, 내년 초에야 매수 확대 기대 [선데이 머니카페]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696752"
     },
     {
-      "title": "美 S&P500 기업, 올해만 자사주 1.2조 달러 매입 전망…“사상 최대 유력”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741651"
+      "title": "세종行 발표되자 발칵 뒤집힌 '신의 직장'…노조 \"공개토론 하자\"",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277578"
     },
     {
-      "title": "잇단 해킹에 달라진 기업들...사이버보험료 급증",
-      "url": "https://n.news.naver.com/mnews/article/660/0000124428"
+      "title": "코스피 외국인 비중 8개월만에 최저…새해는 어떨까",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413251"
     },
     {
-      "title": "유럽 전기차 판매 사상 첫 300만대 돌파…美도 반등 전망",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107598"
+      "title": "출출할 때 찾았는데…연초보다 18% 뛴 '이 간식'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277567"
     },
     {
-      "title": "\"올해도 수고했어\"…지인 선물 줄이고 '나'에게 지갑 여는 연말",
-      "url": "https://n.news.naver.com/mnews/article/001/0016520073"
+      "title": "청주·충주농장 5곳서 구제역 발생…올해 32건으로 ‘껑충’",
+      "url": "https://n.news.naver.com/mnews/article/662/0000111417"
     },
     {
-      "title": "다시 기세 오른 '킹달러'…올해 7.9% 상승, 4년 만에 최대폭 전망",
-      "url": "https://n.news.naver.com/mnews/article/421/0009365268"
+      "title": "67조원 묵혀둔 비트코인 창시자…현금화 전망에 시장 '술렁'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001277591"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:54",
+  "updated": "2026-12-27 09:22",
   "error": null
 }
