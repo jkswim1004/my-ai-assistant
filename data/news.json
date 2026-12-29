@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"1위 못 뺏겨\"…SK하이닉스, HBM 속도전",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370159"
+      "title": "코스피 7764까지 올라야 개미 본전...고점에 물려 29조원 손실 추정",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018076"
     },
     {
-      "title": "“코스피 1%대 빠진다는데 사라고?”…29일 무슨 날이길래",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431411"
+      "title": "젊은 고객 잡은 LF 히스 헤지스… 올해 매출 2.2배 성장",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107699"
     },
     {
-      "title": "'알바생 시점' 15분 영상에 열광…매출 급증한 '이 프랜차이즈'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370061"
+      "title": "삼성디스플레이, ‘올레도스’ 탑재 AR 안경 개발 나서...내년 시제품 공개",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018092"
     },
     {
-      "title": "내년 민간아파트 분양 예정 18만채… 올해 실적보다 3.5% 줄어",
-      "url": "https://n.news.naver.com/mnews/article/020/0003772726"
+      "title": "나스닥 0.38% 하락…美 쿠바 공습·대중 반도체 규제[뉴욕마감]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009369122"
     },
     {
-      "title": "백화점 4사, 설 선물 사전예약 돌입",
-      "url": "https://n.news.naver.com/mnews/article/082/0001413569"
+      "title": "한화시스템, ‘자율전투 AI’ 개발 착수… 무인차·드론이 스스로 판단해 임무 수행",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214527"
     },
     {
-      "title": "자영업자 빚 1100조원 육박… 60%는 다중채무자",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214119"
+      "title": "최태원 대한상의 회장 “수출 1조달러 성과, 기술과 사람에 재투자”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432194"
     },
     {
-      "title": "토스 외부업체 해킹…계열사·제휴사 임직원 정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/374/0000551514"
+      "title": "美, 中 창신메모리 제재 일부 풀어...D램 업계 '초긴장'",
+      "url": "https://n.news.naver.com/mnews/article/014/0005625758"
     },
     {
-      "title": "K-스타트업 10곳 중 8곳 “日과 협력 필요”",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697000"
+      "title": "임원 보수·성과 비교 ‘보수산정액’으로…내년부터 주총소집공고도 표준화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432205"
     },
     {
-      "title": "이재용, 내달 2일 사장단 신년 만찬⋯3년째 '영상 신년사' 공유할 듯",
-      "url": "https://n.news.naver.com/mnews/article/031/0001087233"
+      "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
+      "url": "https://n.news.naver.com/mnews/article/009/0005784004"
     },
     {
-      "title": "70년대생 이후 오너 회장·부회장 100명 돌파…\"'직위 인플레' 뚜렷\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005861166"
+      "title": "신한 슈퍼SOL, 월간 활성 이용자 1300만명 돌파",
+      "url": "https://n.news.naver.com/mnews/article/277/0005862000"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5189.94,
-      "change": -56.49,
-      "change_pct": -1.08
+      "value": 5217.75,
+      "change": 78.66,
+      "change_pct": 1.53
     },
     "kosdaq": {
-      "value": 737.31,
-      "change": 0.08,
-      "change_pct": 0.01
+      "value": 751.43,
+      "change": 13.73,
+      "change_pct": 1.86
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1334.49,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1334.51,
+      "change": 1.26,
+      "change_pct": 0.09
     }
   },
   "gold": {
-    "price_usd": 3635.4,
-    "price_krw": 4851404,
-    "change": -11.3,
-    "change_pct": -0.31
+    "price_usd": 3619.9,
+    "price_krw": 4830792,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:34",
+  "updated": "2026-12-29 12:28",
   "error": null
 }
