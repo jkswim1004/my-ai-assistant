@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "코스피 7764까지 올라야 개미 본전...고점에 물려 29조원 손실 추정",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018076"
+      "title": "고려아연, 호주 '그린수소' 국내 도입 공급망 최적화 기술 개발",
+      "url": "https://n.news.naver.com/mnews/article/092/0002451384"
     },
     {
-      "title": "젊은 고객 잡은 LF 히스 헤지스… 올해 매출 2.2배 성장",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107699"
+      "title": "코스피, 폐장일 1.5%대 하락…삼성전자·SK하이닉스 약세",
+      "url": "https://n.news.naver.com/mnews/article/629/0000566378"
     },
     {
-      "title": "삼성디스플레이, ‘올레도스’ 탑재 AR 안경 개발 나서...내년 시제품 공개",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018092"
+      "title": "김철회 농협손해보험 부사장, 차기 대표이사 최종후보 선정",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743173"
     },
     {
-      "title": "나스닥 0.38% 하락…美 쿠바 공습·대중 반도체 규제[뉴욕마감]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369122"
+      "title": "뉴욕증시 덮친 연말 악재…구글 코드 털리고 금리 5.1% 돌파[월스트리트in]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432532"
     },
     {
-      "title": "한화시스템, ‘자율전투 AI’ 개발 착수… 무인차·드론이 스스로 판단해 임무 수행",
-      "url": "https://n.news.naver.com/mnews/article/366/0001214527"
+      "title": "소득세 과표구간 상향…연봉 5000만원이면 세금 10만원 감소",
+      "url": "https://n.news.naver.com/mnews/article/020/0003773166"
     },
     {
-      "title": "최태원 대한상의 회장 “수출 1조달러 성과, 기술과 사람에 재투자”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432194"
+      "title": "서울시 “서소문고가 관리·감독 미흡 아냐…시공·감리 허위 보고”",
+      "url": "https://n.news.naver.com/mnews/article/119/0003171906"
     },
     {
-      "title": "美, 中 창신메모리 제재 일부 풀어...D램 업계 '초긴장'",
-      "url": "https://n.news.naver.com/mnews/article/014/0005625758"
+      "title": "\"내년이 더 걱정\" 건설·車 기업 체감경기 싸늘",
+      "url": "https://n.news.naver.com/mnews/article/009/0005784332"
     },
     {
-      "title": "임원 보수·성과 비교 ‘보수산정액’으로…내년부터 주총소집공고도 표준화",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432205"
+      "title": "최근 경기 정점은 2022년 9월…'경기 확장기' 28개월 지속",
+      "url": "https://n.news.naver.com/mnews/article/008/0005461747"
     },
     {
-      "title": "서울 빌라 원룸 전월세 동반 상승…평균 월세 71만원",
-      "url": "https://n.news.naver.com/mnews/article/009/0005784004"
+      "title": "숙박음식업 한파·소비 줄었다…투자도 두 달째 동반 감소(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016526962"
     },
     {
-      "title": "신한 슈퍼SOL, 월간 활성 이용자 1300만명 돌파",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862000"
+      "title": "‘엔진결함’ 현대차·기아, 미국 50개주 등과 1천억 대 합의",
+      "url": "https://n.news.naver.com/mnews/article/056/0012322717"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5217.75,
-      "change": 78.66,
-      "change_pct": 1.53
+      "value": 5155.24,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 751.43,
-      "change": 13.73,
-      "change_pct": 1.86
+      "value": 767.62,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1334.51,
-      "change": 1.26,
-      "change_pct": 0.09
+      "value": 1336.38,
+      "change": -0.76,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3619.9,
-    "price_krw": 4830792,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3561.6,
+    "price_krw": 4759651,
+    "change": -41.5,
+    "change_pct": -1.15
   },
-  "updated": "2026-12-29 12:28",
+  "updated": "2026-12-30 10:45",
   "error": null
 }
