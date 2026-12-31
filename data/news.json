@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "고려아연, 호주 '그린수소' 국내 도입 공급망 최적화 기술 개발",
-      "url": "https://n.news.naver.com/mnews/article/092/0002451384"
+      "title": "한화에어로, K9A2 개발 완료…2028년 본격 양산",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743766"
     },
     {
-      "title": "코스피, 폐장일 1.5%대 하락…삼성전자·SK하이닉스 약세",
-      "url": "https://n.news.naver.com/mnews/article/629/0000566378"
+      "title": "무신사, 중국 티몰서 '글로벌 패션 라이징 스타상' 수상",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529375"
     },
     {
-      "title": "김철회 농협손해보험 부사장, 차기 대표이사 최종후보 선정",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743173"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/214/0001545399"
     },
     {
-      "title": "뉴욕증시 덮친 연말 악재…구글 코드 털리고 금리 5.1% 돌파[월스트리트in]",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432532"
+      "title": "[속보] 올해 연간 물가 2.7% 상승…고유가에 3년 만에 최고",
+      "url": "https://n.news.naver.com/mnews/article/011/0004698288"
     },
     {
-      "title": "소득세 과표구간 상향…연봉 5000만원이면 세금 10만원 감소",
-      "url": "https://n.news.naver.com/mnews/article/020/0003773166"
+      "title": "YTN 민영화 2년 10개월 만에 뒤집혔다… 방미통위, 유진 최대주주 자격 직권취소",
+      "url": "https://n.news.naver.com/mnews/article/014/0005626938"
     },
     {
-      "title": "서울시 “서소문고가 관리·감독 미흡 아냐…시공·감리 허위 보고”",
-      "url": "https://n.news.naver.com/mnews/article/119/0003171906"
+      "title": "‘모두의카드’ 새벽 첫차도 추가 환급…청소년도 30% 돌려준다",
+      "url": "https://n.news.naver.com/mnews/article/056/0012323443"
     },
     {
-      "title": "\"내년이 더 걱정\" 건설·車 기업 체감경기 싸늘",
-      "url": "https://n.news.naver.com/mnews/article/009/0005784332"
+      "title": "정부, 2차 공공기관 이전 140곳 우선 고시… 한은·농협 등 34곳은 법 개정 뒤",
+      "url": "https://n.news.naver.com/mnews/article/008/0005462297"
     },
     {
-      "title": "최근 경기 정점은 2022년 9월…'경기 확장기' 28개월 지속",
-      "url": "https://n.news.naver.com/mnews/article/008/0005461747"
+      "title": "신한금융, 지주·은행에 '포용금융책임자' CIFO 지정",
+      "url": "https://n.news.naver.com/mnews/article/014/0005627106"
     },
     {
-      "title": "숙박음식업 한파·소비 줄었다…투자도 두 달째 동반 감소(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016526962"
+      "title": "다우 '5만선 붕괴'…금리 인상 신호에 뉴욕증시 사흘째 하락[월스트리트in]",
+      "url": "https://n.news.naver.com/mnews/article/018/0006433096"
     },
     {
-      "title": "‘엔진결함’ 현대차·기아, 미국 50개주 등과 1천억 대 합의",
-      "url": "https://n.news.naver.com/mnews/article/056/0012322717"
+      "title": "한국앤컴퍼니그룹, 회장실 만들고 법무조직 키운다...\"컨트롤타워 강화\"",
+      "url": "https://n.news.naver.com/mnews/article/014/0005627029"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5155.24,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 767.62,
+      "value": 761.8,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24936.33,
-      "change": -154.3,
-      "change_pct": -0.61
+      "value": 24729.82,
+      "change": -206.51,
+      "change_pct": -0.83
     },
     "usdkrw": {
-      "value": 1336.38,
-      "change": -0.76,
-      "change_pct": -0.06
+      "value": 1332.11,
+      "change": 1.56,
+      "change_pct": 0.12
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -41.5,
     "change_pct": -1.15
   },
-  "updated": "2026-12-30 10:45",
+  "updated": "2026-12-31 10:29",
   "error": null
 }
